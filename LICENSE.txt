@@ -1,4 +1,4 @@
-tThe MIT License (MIT)
+tThe MIT License (MIT)yThe MIT License (MIT)
 
 Copyright (c) 2014 Gabriele Cirulli
 
